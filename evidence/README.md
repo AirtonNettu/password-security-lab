@@ -19,7 +19,7 @@ Os registros abaixo são **transcrições resumidas e sanitizadas** das saídas 
 | 80, 8180 | HTTP |
 | 139, 445 | Samba/SMB |
 | 3306, 5432 | MySQL e PostgreSQL |
-| Outras 11 portas | Serviços adicionais, não explorados neste exercício |
+| Outras 13 portas | Serviços adicionais, não explorados neste exercício |
 
 Observação: o Nmap detectou serviços e versões; isso não confirma, por si só, vulnerabilidades exploráveis.
 
