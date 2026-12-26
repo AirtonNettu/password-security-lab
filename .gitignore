@@ -1,0 +1,20 @@
+# Dados brutos privados do laboratório
+/evidence/raw/
+/evidence/*.log
+/evidence/*.txt
+/evidence/*.xml
+/evidence/*.nmap
+/evidence/*.gnmap
+/evidence/*.html
+/wordlists/
+.env
+.env.*
+*.pcap
+*.pcapng
+*.vdi
+*.vmdk
+*.vbox
+*.ova
+*.7z
+*.zip
+# Revisar e sanitizar imagens antes de adicionar manualmente.
